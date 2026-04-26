@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Koleksi Terbaru 2026</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-black via-gray-900 to-gray-800 text-white font-sans">
+
+  <!-- Navbar -->
+  <header class="flex items-center justify-between px-10 py-6">
+    <div class="text-lg font-semibold tracking-wide">Advanced Nutrition</div>
+    <nav class="space-x-8 text-sm opacity-80">
+      <a href="#">Beranda</a>
+      <a href="#">Produk</a>
+      <a href="#">Manfaat</a>
+      <a href="#">Testimoni</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="grid md:grid-cols-2 items-center px-10 py-20">
+    <div class="space-y-6">
+      <p class="text-red-400 uppercase tracking-widest text-sm">Advanced Collagen Plus</p>
+      <h1 class="text-5xl md:text-6xl font-bold leading-tight">
+        Koleksi Terbaru <br/> 2026
+      </h1>
+      <p class="text-gray-300 text-lg">
+        Tampil lebih percaya diri setiap hari
+      </p>
+
+      <div class="flex items-center space-x-4">
+        <a href="https://wa.me/628123456789" class="bg-white text-black px-6 py-3 rounded-full font-semibold hover:scale-105 transition">
+          Beli Sekarang
+        </a>
+        <button class="flex items-center space-x-2 opacity-80">
+          <span>▶</span>
+          <span>Lihat Video</span>
+        </button>
+      </div>
+
+      <div class="flex space-x-8 pt-6 text-sm text-gray-400">
+        <div>✔ Formula Terbaru</div>
+        <div>✔ Bahan Premium</div>
+        <div>✔ Teruji Klinis</div>
+      </div>
+    </div>
+
+    <div class="flex justify-center mt-10 md:mt-0">
+      <img src="/mnt/data/Untitled.png" class="w-80 drop-shadow-2xl" />
+    </div>
+  </section>
+
+  <!-- Urgency Section -->
+  <section class="text-center py-10 bg-black/40">
+    <h2 class="text-2xl font-semibold">Promo Terbatas Hari Ini</h2>
+    <p class="text-gray-400 mt-2">Diskon hingga 50% + Bonus Gratis Ongkir</p>
+    <div id="countdown" class="text-3xl font-bold mt-4"></div>
+  </section>
+
+  <!-- Testimonial -->
+  <section class="px-10 py-20 grid md:grid-cols-3 gap-8">
+    <div class="bg-white/5 p-6 rounded-xl">
+      <p>"Kulit saya lebih glowing dalam 2 minggu!"</p>
+      <span class="text-sm text-gray-400">– Sarah, 34</span>
+    </div>
+    <div class="bg-white/5 p-6 rounded-xl">
+      <p>"Rambut rontok berkurang drastis!"</p>
+      <span class="text-sm text-gray-400">– Lina, 29</span>
+    </div>
+    <div class="bg-white/5 p-6 rounded-xl">
+      <p>"Kuku jadi lebih kuat dan sehat"</p>
+      <span class="text-sm text-gray-400">– Maya, 41</span>
+    </div>
+  </section>
+
+  <!-- Before After -->
+  <section class="px-10 py-20 text-center">
+    <h2 class="text-3xl font-bold mb-10">Hasil Nyata Pengguna</h2>
+    <div class="grid md:grid-cols-2 gap-10">
+      <div class="bg-white/5 p-6 rounded-xl">Before</div>
+      <div class="bg-white/5 p-6 rounded-xl">After</div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="text-center py-20">
+    <h2 class="text-4xl font-bold">Siap Glow Up?</h2>
+    <p class="text-gray-400 mt-2">Jangan tunggu sampai kehabisan</p>
+    <a href="https://wa.me/628123456789" class="inline-block mt-6 bg-white text-black px-8 py-4 rounded-full font-semibold hover:scale-105">
+      Order Sekarang
+    </a>
+  </section>
+
+  <script>
+    const countdown = document.getElementById('countdown');
+    let time = 3600;
+    setInterval(() => {
+      let minutes = Math.floor(time / 60);
+      let seconds = time % 60;
+      countdown.innerHTML = minutes + 'm ' + seconds + 's';
+      time--;
+    }, 1000);
+  </script>
+
+</body>
+</html>
